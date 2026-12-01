@@ -82,6 +82,7 @@ eval "$(starship init zsh)"
 eval "$(gh completion -s zsh)"
 #eval "$(gh copilot alias -- zsh)"
 #eval "$(logcli --completion-script-zsh)"
+eval "$(zoxide init zsh)"
 
 #source "$HOME/.acme.sh/acme.sh.env"
 #source <(temporal completion zsh)
